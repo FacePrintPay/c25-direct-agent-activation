@@ -71,5 +71,3 @@ start_all_agents_directly() {
 }
 # Run the direct activation
 start_all_agents_directly
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=direct_agent_activation.sh
